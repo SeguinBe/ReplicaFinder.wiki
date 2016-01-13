@@ -1,5 +1,9 @@
 # List of things that still need attention :
 
+## DB
+- [ ] Finally clean the wikiart db (from the base, add 'origin' and remove duplicate)
+- [ ] Set proper index for image_url
+
 ## Indexes
 - [ ] Periodic rebuilding
 - [ ] Reloading after a rebuild
@@ -16,3 +20,6 @@ This is easier or not depending on the type of feature and indexing
 - [ ] Change the endpoints to all have `api/v1` at the beginning for cleanliness _(Easy)_
 - [ ] GET on an image should give back information about the features computed and wether and the indexes it is part of
 
+## Text-Search _(low priority)_
+- [ ] Create text indexes for the database for fields `metadata.author` and `metadata.title`
+- [ ] Add of a textual search API
