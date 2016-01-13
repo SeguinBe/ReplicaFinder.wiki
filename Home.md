@@ -12,7 +12,7 @@ This is a difficult task because the image query is not in the index.
 This is easier or not depending on the type of feature and indexing
 
 ## Others
-- [ ] (Easy) implements the equivalent of the `image_url` functions with `id` (GET, PUT, DELETE) of element and search
-- [ ] (Easy) change the endpoints to all have `api/v1` at the beginning for cleanliness
+- [ ] Implements the equivalent of the `image_url` functions with `id` (GET, PUT, DELETE) of element and search _(Easy)_
+- [ ] Change the endpoints to all have `api/v1` at the beginning for cleanliness _(Easy)_
 - [ ] GET on an image should give back information about the features computed and wether and the indexes it is part of
 
