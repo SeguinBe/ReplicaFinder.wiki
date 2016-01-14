@@ -5,8 +5,8 @@
 - [x] Set proper index for image_url
 
 ## Indexes
-- [ ] Periodic rebuilding
-- [ ] Reloading after a rebuild
+- [x] Periodic rebuilding
+- [x] Reloading after a rebuild
 Probably need to keep a thread running to do this
 Maybe wise to create a class handling all these tasks (and thread-protect it as well??)
 
