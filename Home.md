@@ -1,8 +1,8 @@
 # List of things that still need attention :
 
 ## DB
-- [ ] Finally clean the wikiart db (from the base, add 'origin' and remove duplicate)
-- [ ] Set proper index for image_url
+- [x] Finally clean the wikiart db (from the base, add 'origin' and remove duplicate)
+- [x] Set proper index for image_url
 
 ## Indexes
 - [ ] Periodic rebuilding
