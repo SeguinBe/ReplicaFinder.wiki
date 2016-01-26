@@ -21,5 +21,5 @@ This is easier or not depending on the type of feature and indexing
 - [ ] GET on an image should give back information about the features computed and wether and the indexes it is part of
 
 ## Text-Search _(low priority)_
-- [ ] Create text indexes for the database for fields `metadata.author` and `metadata.title`
-- [ ] Add of a textual search API
+- [x] Create text indexes for the database for fields `metadata.author` and `metadata.title`
+- [x] Add of a textual search API
